@@ -1,4 +1,4 @@
-The Windows binary is built with [Ocra](https://github.com/larsch/ocra). Follow these steps to build your own:
+If you need a native Windows executable, you can build one with [Ocra](https://github.com/larsch/ocra), using the following steps.
 
 ```bash
 # install ruby gems
